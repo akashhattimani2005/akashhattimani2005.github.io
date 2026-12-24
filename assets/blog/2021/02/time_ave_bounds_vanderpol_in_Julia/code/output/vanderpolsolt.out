@@ -1,6 +1,6 @@
 LoadError: The following 1 package failed to precompile:
 
 WebIO 
-Failed to precompile WebIO [0f1e0344-ec1d-5b48-a673-e5cf874b6c29] to "/home/runner/.julia/compiled/v1.13/WebIO/jl_dkX6tC" (ProcessExited(1)).
+Failed to precompile WebIO [0f1e0344-ec1d-5b48-a673-e5cf874b6c29] to "/home/runner/.julia/compiled/v1.13/WebIO/jl_h0khVZ" (ProcessExited(1)).
 
 in expression starting at /home/runner/.julia/packages/PlotlyJS/Tl0he/src/PlotlyJS.jl:1

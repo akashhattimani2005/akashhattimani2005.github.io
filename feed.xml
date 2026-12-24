@@ -9,14 +9,14 @@
 
   <channel>
     <title>
-      <![CDATA[  Ricardo M S Rosa  ]]>
+      <![CDATA[  Akash Hattimani  ]]>
     </title>
-    <link> https://rmsrosa.github.io/ </link>
+    <link> https://akashhattimani2005.github.io/ </link>
     <description>
-      <![CDATA[  Website of Ricardo M. S. Rosa  ]]>
+      <![CDATA[  Website of Akash Hattimani  ]]>
     </description>
     <atom:link
-      href="https://rmsrosa.github.io/feed.xml"
+      href="https://akashhattimani2005.github.io/feed.xml"
       rel="self"
       type="application/rss+xml" />
 
@@ -25,8 +25,8 @@
   <title>
     <![CDATA[  Analytic solutions of RODEs  ]]>
   </title>
-  <link> https://rmsrosa.github.io/blog/2021/2022/11/analytic_rode/index.html </link>
-  <guid> https://rmsrosa.github.io/blog/2021/2022/11/analytic_rode/index.html </guid>
+  <link> https://akashhattimani2005.github.io/blog/2021/2022/11/analytic_rode/index.html </link>
+  <guid> https://akashhattimani2005.github.io/blog/2021/2022/11/analytic_rode/index.html </guid>
   <description>
     <![CDATA[  We discuss the implementation of analytic solutions of random ordinary differential equations within the julia SciML ecosystem, with the aim of benchmarking numerical methods.  ]]>
   </description>  
@@ -35,7 +35,7 @@
   
   
   <atom:author>
-    <atom:name>Ricardo M. S. Rosa</atom:name>
+    <atom:name>Akash Hattimani</atom:name>
   </atom:author>
         
 </item>
@@ -44,8 +44,8 @@
   <title>
     <![CDATA[  Buckingham-Pi Theorem and a julia package  ]]>
   </title>
-  <link> https://rmsrosa.github.io/blog/2021/05/unitfulbuckinghampi/index.html </link>
-  <guid> https://rmsrosa.github.io/blog/2021/05/unitfulbuckinghampi/index.html </guid>
+  <link> https://akashhattimani2005.github.io/blog/2021/05/unitfulbuckinghampi/index.html </link>
+  <guid> https://akashhattimani2005.github.io/blog/2021/05/unitfulbuckinghampi/index.html </guid>
   <description>
     <![CDATA[  We discuss the Buckingham-Pi Theorem and the implementation of the julia package UnitfulBuckinghamPi.jl.  ]]>
   </description>  
@@ -54,7 +54,7 @@
   
   
   <atom:author>
-    <atom:name>Ricardo M. S. Rosa</atom:name>
+    <atom:name>Akash Hattimani</atom:name>
   </atom:author>
         
 </item>
@@ -63,8 +63,8 @@
   <title>
     <![CDATA[  Computing time average bounds for the Van der Pol oscillator in Julia  ]]>
   </title>
-  <link> https://rmsrosa.github.io/blog/2021/02/time_ave_bounds_vanderpol_in_Julia/index.html </link>
-  <guid> https://rmsrosa.github.io/blog/2021/02/time_ave_bounds_vanderpol_in_Julia/index.html </guid>
+  <link> https://akashhattimani2005.github.io/blog/2021/02/time_ave_bounds_vanderpol_in_Julia/index.html </link>
+  <guid> https://akashhattimani2005.github.io/blog/2021/02/time_ave_bounds_vanderpol_in_Julia/index.html </guid>
   <description>
     <![CDATA[  We compute time-average bounds for the Van der Pol oscillator using both the time-evolution of the differential equation and convex minimization with Sum of Squares. We use the Julia language and the SciMl and Flux ecosystems.  ]]>
   </description>  
@@ -73,7 +73,7 @@
   
   
   <atom:author>
-    <atom:name>Ricardo M. S. Rosa</atom:name>
+    <atom:name>Akash Hattimani</atom:name>
   </atom:author>
         
 </item>
@@ -82,8 +82,8 @@
   <title>
     <![CDATA[  Time average bounds via Sum of Squares  ]]>
   </title>
-  <link> https://rmsrosa.github.io/blog/2021/02/time_ave_bounds_SoS/index.html </link>
-  <guid> https://rmsrosa.github.io/blog/2021/02/time_ave_bounds_SoS/index.html </guid>
+  <link> https://akashhattimani2005.github.io/blog/2021/02/time_ave_bounds_SoS/index.html </link>
+  <guid> https://akashhattimani2005.github.io/blog/2021/02/time_ave_bounds_SoS/index.html </guid>
   <description>
     <![CDATA[  A convex minimization approach and a minimax formula for obtaining optimal bounds for time averages of quantities of solutions of differential equations, and a Sum of Squares technique to approximate such bounds.  ]]>
   </description>  
@@ -92,7 +92,7 @@
   
   
   <atom:author>
-    <atom:name>Ricardo M. S. Rosa</atom:name>
+    <atom:name>Akash Hattimani</atom:name>
   </atom:author>
         
 </item>
@@ -101,8 +101,8 @@
   <title>
     <![CDATA[  Greetings  ]]>
   </title>
-  <link> https://rmsrosa.github.io/blog/2021/02/greetings/index.html </link>
-  <guid> https://rmsrosa.github.io/blog/2021/02/greetings/index.html </guid>
+  <link> https://akashhattimani2005.github.io/blog/2021/02/greetings/index.html </link>
+  <guid> https://akashhattimani2005.github.io/blog/2021/02/greetings/index.html </guid>
   <description>
     <![CDATA[  Introductory post in my blog  ]]>
   </description>  
@@ -111,7 +111,7 @@
   
   
   <atom:author>
-    <atom:name>Ricardo M. S. Rosa</atom:name>
+    <atom:name>Akash Hattimani</atom:name>
   </atom:author>
         
 </item>

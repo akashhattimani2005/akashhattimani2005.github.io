@@ -1,4 +1,4 @@
-Sitemap: https://rmsrosa.github.io/sitemap.xml
+Sitemap: https://akashhattimani2005.github.io/sitemap.xml
 
 User-agent: *
 Disallow:
