@@ -31,6 +31,8 @@ The research aims to develop policy recommendations for reducing exclusion in di
 
 **Internal Advisor:** Prof. Sumit Mishra, Krea University.
 
+**External Supervisor:** Mr. Animesh Jain, Senior Policy Fellow, Policy Analytics and Insights Unit, Office of the Principal Scientific Adviser to the Government of India.
+
 ### Mapping of Industrial R&D Expenditure Across 600 Firms in India
 
 *Research Project | Office of the Principal Scientific Adviser to the Government of India, 2025*
