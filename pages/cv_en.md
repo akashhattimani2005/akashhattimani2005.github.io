@@ -6,4 +6,4 @@
 
 [Download CV (PDF)](/assets/Akash%20Hattimani_Resume468.pdf)
 
-<iframe src="/assets/Akash%20Hattimani_Resume468.pdf" width="100%" height="900px"></iframe>
+\textinput{/assets/cv-embed.html}
