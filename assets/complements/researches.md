@@ -1,103 +1,57 @@
-## Navier-Stokes equations and turbulence
 
-![Vorticity Level sets.](/assets/img/nsepersim.gif)
-> Level sets of vorticity in a periodic, two-mode-forced incompressible 2D Navier-Stokes pseudo-spectrally simulated flow. ([Click here for an extended simulation)](/assets/img/movie01xx.mp4))
+# Research
 
-Turbulence is a fascinating phenomenom. It occurs in many types of fluids under various conditions. From the most visible ones, as in the formation of currents in rivers, to more hidden ones, as the flow of blood and other fluids in our bodies, of oil and gas in pipelines and wellbores, and of magma in the Earth's mantle and in magma chambers.
+My research interests lie at the intersection of development economics, public policy and data science. I am particularly interested in financial inclusion, digital public infrastructure, technology governance and the use of quantitative methods to understand development outcomes.
 
-Despite the fact that there are well-accepted mathematical models to describe the motion of the associated fluid flows, explicit solutions to the modeling systems of equations exist only in very particular cases, so that alternative routes are needed.
+## Selected Research
 
-Numerical solutions are largely exploited in engineering problems. However, in the case of turbulent flows, the complexity of the flow is such that the required mesh resolution for numerically modelling the dynamics of all the energetic spatial and temporal structures of the flow is impracticle for the current and even forthcoming computational power. Hence, appropriate simplifications and lower dimensional models must still be used. For this reason, research in turbulence is still a very active field.
+### Banking Adoption in Andhra Pradesh: A Sub-District Level Analysis Using 2011 Census Data
 
-My research mainly focuses on the system of equations known as the homogeneous and incompressible Navier-Stokes equations (iNSE), which is a model for the flow of certain Newtonian fluids such as water and oil, under most conditions. In a sense, this is the simplest possible type of fluid, but which already presents many theoretical and practical challenges.
+*Preprint / Working Paper | SSRN, 2026*
 
-In particular, the question of well-posedness of the iNSE is still an open problem and is currently a point of intense research due to some recent advances in similar problems. This question is one of the Millenium Problems, for which there is a one-million dolar prize.
+This study examines the factors associated with banking adoption across 1,128 sub-districts in Andhra Pradesh using 2011 Census data.
 
-My interest, however, is mostly devoted to building a mathematical foundation for rigorous results related to turbulence. This comprises
+Using Ordinary Least Squares (OLS) regression, the research investigates the relationship between banking adoption and indicators of digital connectivity, literacy and demographic characteristics.
 
-looking for estimates of turbulence-related time-averaged mean quantities for Leray-Hopf weak solutions of the iNSE;
-developing and analysing a proper framework for statistical solutions of the iNSE as a rigorous way of assessing ensemble averages of the flow; and
-numerically investigating the results associated with the previous two items.
+The analysis identifies mobile phone penetration and internet access as significant predictors of banking adoption, controlling for literacy and demographic factors. The study contributes to discussions on the relationship between digital connectivity and financial inclusion.
 
-## Abstract statistical solutions
+**Methods:** OLS regression, sub-district level data analysis.
 
-![Phase-space and trajectory statistical solutions.](/assets/img/StatisticalSolution.jpg)
-> Representation of a push-forward of an initial measure by a semigroup (top); a phase-space statistical solution (middle); and a trajectory statistical solution (bottom).
+### Building Inclusive Welfare Services Through DPI: Evidence on Aadhaar Errors and Policy Recommendations to Mitigate Exclusion
 
-This work stemmed from the study of statistical solutions of the Navier-Stokes. It aims towards a generalization of this notion to various types of evolution equations.
+*Ongoing Capstone Research Thesis | Krea University, 2026*
 
-An abstract framework is formulated in which the phase-space of the evolutionary system is assumed to be a Hausdorff topological space, and the evolution equation is considered in a weak sense, in the dual of a topological vector space.
+This research examines how errors in Aadhaar records may contribute to exclusion from welfare services in India. It investigates the relationship between Aadhaar-related errors and welfare denial across five government schemes.
 
-The main results obtained so far in this context are
+The study uses Dalberg's State of Aadhaar 2019 dataset, covering 17,332 households, and applies logistic regression to estimate the association between Aadhaar errors and welfare denial.
 
-1. the existence of solutions to the associated initial value problem under simple and natural conditions;
-1. a vast number of applications showing the applicability of the theory; and
-1. conditions for the convergence of subnets of statistical solutions depending on parameters of a family of equations.
-There are challenging functional-analytic and measure-theoretic problems involved in this line of research due to the high degree of abstraction and the need to be as applicable as possible.
+The research aims to develop policy recommendations for reducing exclusion in digital public infrastructure. It also explores a SHAP-based Explainable Artificial Intelligence (XAI) framework to improve the interpretability of model results and identify potential sources of exclusion.
 
-## Infinite-dimensional dynamical systems
+**Methods:** Logistic regression, explainable AI, SHAP, quantitative policy analysis.
 
-![Dynamic Sugar Loaf](/assets/img/pao_de_acucar_dinamico.gif)
-> The "Dynamic Sugar Loaf", made of a heteroclinic cycle, a repeller focus as the Sun, and water waves completing the picture of a famous landmark in Rio de Janeiro.
+**Internal Advisor:** Prof. Sumit Mishra, Krea University.
 
-Several real-life phenomena and advanced technological problems are modeled with systems involving evolutionary partial differential equations. Such systems appear in a multitude of areas, such as Physics, Engineering, Biology, Chemistry, Biochemistry, Finance, and so on.
+### Mapping of Industrial R&D Expenditure Across 600 Firms in India
 
-As evolutionary partial differential equations, they may generate dynamical systems in phase spaces which are of infinite dimension. Many of these systems have very rich dynamics.
+*Research Project | Office of the Principal Scientific Adviser to the Government of India, 2025*
 
-The study of evolutionary partial differential equations is thus of great interest and very challenging.
+As a Project Intern with the Policy Analytics and Insights Unit (PAIU), I contributed to research examining India's industrial research and development ecosystem.
 
-I started my research precisely in this area, working on it since my MSc at IM-UFRJ, continuing on it during my PhD at the Indiana University and thereafter. The study of evolutionary nonlinear partial differential equations as infinite-dimensional dynamical system was just taking off prior to my MSc and have been flourishing since then.
+The project involved collecting and validating firm-level R&D expenditure and revenue data for 600 firms using annual reports and the CMIE Prowess database. I also reviewed literature to inform firm selection, sectoral representation and data availability.
 
-I have worked on several different types of nonlinear partial differential equations, from reaction-diffusion equations, to fluid-flow, dispersive, and wave-type equations. Currently, I have been working on fluid-flow models with viscous heating, important in some situations of magma flows and certain oil flows in pipelines.
+The analysis examined patterns in industrial R&D investment through descriptive and comparative statistics. I contributed to data visualisation, report writing and policy recommendations relating to India's Science, Technology and Innovation (STI) ecosystem.
 
-Important questions in this field include
+**Methods:** Data collection and validation, descriptive statistics, R&D intensity, sectoral analysis and data visualisation.
 
-1. assessing the local well posedness of the system;
-1. assessing the global well-posedness of the system and the existence of an associated dynamical system;
-1. understanding the complexity of the associated dynamics;
-1. analysing the possible finite-dimensionality of the asymptotic behavior of the system;
-1. looking for finite-dimensional systems mimicking or approximating the dynamics of the system;
-1. understanding the effect of the approximation of the infinite-dimensional system by finite-dimensional numerical schemes;
-1. exploiting the finite dimensional asymptotic behavior of some system for control purposes; and so on.
+**Output:** Co-authored report, *Mapping of Industrial R&D Expenditure Across 600 Firms in India: Present Landscape and Future Roadmaps* (2025).
 
-## Modeling the salt and pre-salt layers for pre-salt oil exploitation
+---
 
-![Deep water prospection](/assets/img/BrazilDeepwater.jpg)
-> Deep water prospection aspects
+## Research Interests
 
-![Time-evolution of sediment and salt layers](/assets/img/potencial_ms_cropped.gif)
-> The salt layer, below, in yellow, modeled as a visco-elastic fluid, and being deformed into "mushroom"-like diapirs (geological intrusion), under the load of different layers of elastic sedimentary rocks.
-
-Pre-salt oil became a fundamental asset for Brazil, but its exploitation is an extraordinary task.
-
-The oil prospected before the pre-salt era lies in sedimentary layers at the bottom of the ocean or below ground. The pre-salt oil, on the other hand, lies within a carbonaceous layer, just below a thick 2km salt layer, which is below the sedimentary layers, and at the bottom of the ocean. The difficulties for prospection are enormous.
-
-The aim of this project was initially to find a better model for the kinematics of the salt layer and then to study the behavior of the salt layer according to this model.
-
-Salt rocks in the Earth's crust behave as solids on small time scales, but display a viscoelastic behavior on intermediate and long time scales. Some works assume a Newtonian viscous model or an Oldroyd-B visco-elastic model. We consider, on the other hand, a more general visco-elastic model proposed by I-Shi Liu (IM-UFRJ) that we termed the Mooney-Rivlin-Liu model.
-
-Using experimental data obtained from a number of tests on samples of different types of salt rocks, we have showed that our model fits considerably better the observed deformations.
-
-Having validated the model, we studied its analytical properties as well as some qualitive properties relevant for
-
-1. the evolution of the salt layer in the Earth's crust;
-1. the formation of salt diapirs flowing into the upper sediment layer;
-1. the mechanical properties involved in the drilling process of boreholes through the salt layer; and
-1. the optimization of the drilling path throught the different layers.
-
-This is a joint project with CENPES/PETROBRÁS. We are now renewing this project to continue researching the properties of the salt layer and to include developing a model for the pre-salt layer and analysing the interaction between all those layers according to these models.
-
-These diverse studies involve analysis of partial differential equations, dynamical systems, optimization methods, numerical analysis, and computer simulations.
-
-## Mathematics in the brewing process
-
-![Hop flowers and humulone conversion to iso-humulone](/assets/img/hop_image_and_utilization.png)
-> Hop flowers and a plot of an experimental data of the humulone to iso-humulone conversion and a fitting by a saturation model.
-
-There is a multitude of physical, chemical, and biological processes ocurring during the brewing and storage stages of beer manufacture.
-
-Many of these processes can be given a mathematical formulation, and most of them can be modeled with systems of ordinary or partial differential equations. These are the sort of models that interest me the most (besides drinking the end product, of course).
-
-From the physicochemical processes that turn the starch within the barley malt (one of the four main ingredients of beer) into the sugary wort that feeds the yeast (the most fundamental ingredient of beer); to the physicochemical process that turn the bitter and slightly soluble alpha-acids present in the hops (the third main ingredient of beer in this list) into the much more bitter and more soluble iso-alpha-acids that help balance the lingering sweetness that remains from the wort; to the biochemical processes involved when the yeast turns most of the sugar in the wort into alchohol and other aromatic compounds that make for a delicious (or not) beer. These are typical processes where ordinary differential equations can be used as models. (In case you notice anything missing, the fourth ingredient not mentioned yet is the most abundant one, namely water, which serves as the solvent for the other compounds.)
-
-In most situations these processes can be assumed to occur within a spatially homogeneous and static medium, leading to systems of ordinary differential equations. Sometimes, however, the proccess requires the media to be treated as a flowing fluid, either as Newtonian-type flow inside a mash tun, a kettle, or a fermentation tank, or as a fluid flowing through a porous bed of spent grains, as in the sparging step. These processes lead to partial differential equations and are particularly important in the very design of the equipment, for efficiency (optimization) purposes.
+- Development Economics and Financial Inclusion
+- Digital Public Infrastructure and Welfare Delivery
+- Artificial Intelligence Governance and Explainable AI
+- Science, Technology and Innovation Policy
+- Agriculture and Rural Development
+- Quantitative Policy Research and Applied Econometrics
