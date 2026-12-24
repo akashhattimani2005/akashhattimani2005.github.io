@@ -38,7 +38,7 @@ the blog post dates.
 function hfun_blogposts(lang)
     curyear = year(Dates.today())
     io = IOBuffer()
-    for year in curyear:-1:2021
+    for year in curyear:-1:2026
         ys = "$year"
         year < curyear && write(io, "\n**$year**\n")
         for month in 12:-1:1
