@@ -5,11 +5,11 @@ Add here global page variables to use throughout your
 website.
 The website_* must be defined for the RSS to work
 -->
-@def website_title = "Ricardo M S Rosa"
-@def website_descr = "Website of Ricardo M. S. Rosa"
-@def website_url   = "https://rmsrosa.github.io/"
+@def website_title = "Akash Hattimani"
+@def website_descr = "Website of Akash Hattimani"
+@def website_url   = "https://akashhattimani2005.github.io/"
 
-@def author = "Ricardo M. S. Rosa"
+@def author = "Akash Hattimani"
 
 @def mintoclevel = 2
 @def maxtoclevel = 2
@@ -17,7 +17,7 @@ The website_* must be defined for the RSS to work
 @def hasplotly = false
 
 @def generate_rss = true
-@def pt_lang = true
+@def pt_lang = false
 
 <!--
 Add here files or directories that should be ignored by Franklin, otherwise
