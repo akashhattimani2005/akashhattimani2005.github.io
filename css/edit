@@ -1,35 +1,58 @@
+
 /* ==================================================================
-    VARIABLES
+   VARIABLES
 ================================================================== */
 
 :root {
-  --block-background: #f8f8f8;
+  --block-background: #f7f7f7;
   --small: 14px;
-  --normal: 18px;
-  --text-color: hsv(0, 0%, 20%);
+  --normal: 17px;
+  --text-color: #333333;
 }
 
 /* ==================================================================
-    Body
+   BODY AND DEFAULT LAYOUT
 ================================================================== */
 
-
-body { 
-    margin:0;
-  }
-
-/* ==================================================================
-    DEFAULT FONT AND LAYOUT
-================================================================== */
+body {
+  margin: 0;
+  background: #ffffff;
+}
 
 html {
-  font-family: Helvetica, Arial, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
   font-size: var(--normal);
   color: var(--text-color);
 }
 
+.franklin-content {
+  position: relative;
+  padding-left: 0;
+  padding-right: 0;
+  line-height: 1.55;
+}
+
+/* Consistent, readable content width */
+
+@media (min-width: 940px) {
+  .franklin-content {
+    width: 760px;
+    max-width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (max-width: 939px) {
+  .franklin-content {
+    width: 88%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
 /* ==================================================================
-    BASIC GRID FOR PROFILE PIC
+   PROFILE IMAGE
 ================================================================== */
 
 .franklin-content .row {
@@ -38,7 +61,7 @@ html {
 
 .franklin-content .left {
   float: left;
-  margin-right: 15px;
+  margin-right: 22px;
 }
 
 .franklin-content .right {
@@ -47,8 +70,9 @@ html {
 
 .franklin-content .container img {
   width: auto;
+  max-width: 100%;
   padding-left: 0;
-  border-radius: 10px;
+  border-radius: 0;
 }
 
 .franklin-content .footnote {
@@ -58,146 +82,55 @@ html {
 }
 
 /* ==================================================================
-    FOOT / COPYRIGHT
+   HEADINGS
 ================================================================== */
-
-.franklin-content .page-foot a {
-  text-decoration: none;
-  color: #a6a2a0;
-  text-decoration: underline;
-}
-
-.page-foot {
-  font-size: 80%;
-  font-family: Arial, serif;
-  color: #a6a2a0;
-  text-align: center;
-  margin-top: 6em;
-  border-top: 1px solid lightgrey;
-  padding-top: 2em;
-  margin-bottom: 4em;
-}
-
-/* ==================================================================
-    TEXT GEOMETRY
-================================================================== */
-
-.franklin-toc li {
-  /* Avoid clickable elements being too close together. */
-  margin: 0.6rem 0;
-}
-
-.franklin-content {
-  position: relative;
-  padding-left: 12.5%;
-  padding-right: 12.5%;
-  line-height: 1.35em;
-}
-
-/* On wide screens, fix content width to a max value. */
-@media (min-width: 940px) {
-  .franklin-content {
-    width: 705px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-}
-
-/* On narrow device, reduce margins. */
-@media (max-width: 480px) {
-  .franklin-content {
-    padding-left: 6%;
-    padding-right: 6%;
-  }
-}
-
-/* ==================================================================
-    TITLES
-================================================================== */
-
-.franklin-content h1 { font-size: 24px; }
-.franklin-content h2 { font-size: 22px; }
-.franklin-content h3 { font-size: 20px; }
-
-.franklin-content h2,
-h3,
-h4,
-h5,
-h6 {
-  color: #4b93d6;
-  text-align: left;
-}
 
 .franklin-content h1 {
-  color: #4b93d6;
-  text-align: center;
-  padding-bottom: 0.5em;
-  border-bottom: 3px double lightgrey;
-  margin-top: 1em;
+  color: #222222;
+  font-size: 28px;
+  font-weight: 600;
+  text-align: left;
+  border: none;
+  padding-bottom: 0;
+  margin-top: 1.3em;
   margin-bottom: 1em;
 }
 
 .franklin-content h2 {
-  padding-bottom: 0.3em;
-  border-bottom: 1px solid lightgrey;
-  margin-top: 2em;
-  margin-bottom: 1em;
+  color: #222222;
+  font-size: 22px;
+  font-weight: 600;
+  text-align: left;
+  border: none;
+  padding-bottom: 0;
+  margin-top: 1.8em;
+  margin-bottom: 0.8em;
 }
 
-.franklin-content h1 a { color: inherit; }
-.franklin-content h1 a:hover { text-decoration: none; }
-.franklin-content h2 a { color: inherit; }
-.franklin-content h2 a:hover { text-decoration: none; }
-.franklin-content h3 a { color: inherit; }
-.franklin-content h3 a:hover { text-decoration: none; }
-.franklin-content h4 a { color: inherit; }
-.franklin-content h4 a:hover { text-decoration: none; }
-.franklin-content h5 a { color: inherit; }
-.franklin-content h5 a:hover { text-decoration: none; }
-.franklin-content h6 a { color: inherit; }
-.franklin-content h6 a:hover { text-decoration: none; }
-
-.franklin-content table {
-  margin-left: auto;
-  margin-right: auto;
-  border-collapse: collapse;
-  text-align: center;
+.franklin-content h3,
+.franklin-content h4,
+.franklin-content h5,
+.franklin-content h6 {
+  color: #333333;
+  text-align: left;
+  font-weight: 600;
 }
 
-.franklin-toc ol ol {
-  list-style-type: lower-alpha;
-}
-
-.franklin-content th,
-td {
-  font-size: var(--small);
-  padding: 10px;
-  border: 1px solid black;
-}
-
-.franklin-content blockquote {
-  background: var(--block-background);
-  border-left: 7px solid #a8a8a8;
-  margin: 1.5em 10px;
-  padding: 0.5em 10px;
-  font-style: italic;
-}
-
-.franklin-content blockquote p {
-  display: inline;
+.franklin-content h1 a,
+.franklin-content h2 a,
+.franklin-content h3 a,
+.franklin-content h4 a,
+.franklin-content h5 a,
+.franklin-content h6 a {
+  color: inherit;
 }
 
 /* ==================================================================
-    GENERAL FORMATTING
+   LINKS
 ================================================================== */
 
-/* Spacing between bullet points. */
-.franklin-content li p {
-  margin: 6px 0;
-}
-
 .franklin-content a {
-  color: #004de6;
+  color: #285b91;
   text-decoration: none;
 }
 
@@ -206,11 +139,99 @@ td {
 }
 
 /* ==================================================================
-    HYPERREFS AND FOOTNOTES
+   PARAGRAPHS AND LISTS
 ================================================================== */
 
-.franklin-content .eqref a { color: green; }
-.franklin-content .bibref a { color: green; }
+.franklin-content p {
+  margin-top: 0.8em;
+  margin-bottom: 0.8em;
+}
+
+.franklin-content li p {
+  margin: 6px 0;
+}
+
+.franklin-toc li {
+  margin: 0.6rem 0;
+}
+
+/* ==================================================================
+   TABLES
+================================================================== */
+
+.franklin-content table {
+  margin-left: auto;
+  margin-right: auto;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.franklin-content th,
+.franklin-content td {
+  font-size: var(--small);
+  padding: 9px;
+  border: 1px solid #dddddd;
+}
+
+/* ==================================================================
+   BLOCKQUOTES
+================================================================== */
+
+.franklin-content blockquote {
+  background: var(--block-background);
+  border-left: 3px solid #cccccc;
+  margin: 1.5em 0;
+  padding: 0.5em 15px;
+  font-style: italic;
+}
+
+.franklin-content blockquote p {
+  display: inline;
+}
+
+/* ==================================================================
+   IMAGES
+================================================================== */
+
+.franklin-content img {
+  max-width: 100%;
+  height: auto;
+  padding-left: 0;
+}
+
+.franklin-content .img-small img {
+  text-align: center;
+  padding-left: 0;
+}
+
+/* ==================================================================
+   FOOTER
+================================================================== */
+
+.page-foot {
+  font-size: 13px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #888888;
+  text-align: center;
+  margin-top: 4em;
+  border-top: 1px solid #eeeeee;
+  padding-top: 1.5em;
+  margin-bottom: 2em;
+}
+
+.franklin-content .page-foot a {
+  color: #888888;
+  text-decoration: underline;
+}
+
+/* ==================================================================
+   FOOTNOTES AND REFERENCES
+================================================================== */
+
+.franklin-content .eqref a,
+.franklin-content .bibref a {
+  color: #285b91;
+}
 
 .franklin-content sup {
   font-size: 70%;
@@ -224,14 +245,14 @@ td {
 }
 
 .franklin-content .fndef tr,
-td {
+.franklin-content .fndef td {
   padding: 0;
   border: 0;
   text-align: left;
 }
 
 .franklin-content .fndef tr {
-  border-left: 2px solid lightgray;
+  border-left: 2px solid #dddddd;
 }
 
 .franklin-content .fndef td.fndef-backref {
@@ -247,48 +268,7 @@ td {
 }
 
 /* ==================================================================
-    IMAGES in CONTENT
-================================================================== */
-
-.franklin-content img {
-  /* width: 70%; */
-  text-align: center;
-  max-width: 100%;
-  padding-left: 0%;
-}
-
-.franklin-content .img-small img {
-  /* width: 50%; */
-  text-align: center;
-  padding-left: 20%;
-}
-
-/* ==================================================================
-    KATEX
-================================================================== */
-
-body { counter-reset: eqnum; }
-
-.katex { font-size: 1em !important; }
-
-.katex-display .katex {
-  /* Overwrite KaTeX settings. */
-  display: inline-block;
-
-  /* Allow display equations to wrap on small screens. */
-  white-space: normal;
-}
-
-.katex-display::after {
-  counter-increment: eqnum;
-  content: "(" counter(eqnum) ")";
-  position: relative;
-  float: right;
-  padding-right: 5px;
-}
-
-/* ==================================================================
-    CODE & HIGHLIGHT.JS
+   CODE
 ================================================================== */
 
 code {
@@ -298,45 +278,33 @@ code {
   font-size: var(--small);
 }
 
-/* .franklin-content code { */
-
-/* background-color: rgba(27,31,35,0.05); */
-
-/* padding: 0.1em 0.2em; */
-
-/* border-radius: 2px; */
-
-/* font-size: 90%; } */
-
 .hljs {
   font-size: var(--small);
-  line-height: 1.35em;
-  border-radius: 10px;
+  line-height: 1.45em;
+  border-radius: 3px;
 }
 
-.hljs-meta,
-.hljs-metas,
-.hljs-metap { font-weight: bold; }
-
-.hljs-meta { color: rgb(25, 179, 51); }
-
-.hljs-metas { color: red; }
-
-.hljs-metap { color: rgb(51, 131, 231); }
-
 /* ==================================================================
-    BOXES
+   KATEX
 ================================================================== */
 
-.franklin-content .colbox-blue {
-  background-color: #eef3f5;
-  padding-top: 5px;
-  padding-right: 10px;
-  padding-left: 10px;
-  padding-bottom: 5px;
-  margin-left: 5px;
-  margin-top: 5px;
-  margin-bottom: 5px;
-  border-radius: 0 10px 10px 0;
-  border-left: 5px solid #4c9cf1;
+body {
+  counter-reset: eqnum;
+}
+
+.katex {
+  font-size: 1em !important;
+}
+
+.katex-display .katex {
+  display: inline-block;
+  white-space: normal;
+}
+
+.katex-display::after {
+  counter-increment: eqnum;
+  content: "(" counter(eqnum) ")";
+  position: relative;
+  float: right;
+  padding-right: 5px;
 }
