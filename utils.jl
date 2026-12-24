@@ -1,17 +1,5 @@
 using Dates
 
-portuguese_months = [
-    "janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho",
-    "agosto", "setembro", "outubro", "novembro", "dezembro"
-]
-portuguese_months_abbrev = [
-    "jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out",
-    "nov", "dez"
-]
-portuguese_days = ["domingo", "segunda", "terça", "quarta", "quinta", "sexta", "sábado"]
-portuguese_days_abbrev = ["dom", "seg", "ter", "qua", "qui", "sex", "sab"]
-Dates.LOCALES["portuguese"] = Dates.DateLocale(portuguese_months, portuguese_months_abbrev, portuguese_days, portuguese_days_abbrev)
-
 """
     {{ cpfiletosite filenamvec }}
 
@@ -61,11 +49,7 @@ function hfun_blogposts(lang)
                     rawdate = Date(pubdate, dateformat"d U Y")
                     days[i] = day(rawdate)
                 end
-                if lang[1] == "portuguese"
-                    date = replace(Dates.format(rawdate, "d U YYYY", locale=lang[1]), " " => " de ")
-                else
-                    date = Dates.format(rawdate, "U d, YYYY")
-                end
+                date = Dates.format(rawdate, "U d, YYYY")
                 lines[i] = "\n[$title]($url)\n$date\n"
             end
             # sort by day
