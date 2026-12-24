@@ -32,8 +32,6 @@ html {
   line-height: 1.55;
 }
 
-/* Consistent, readable content width */
-
 @media (min-width: 940px) {
   .franklin-content {
     width: 760px;
@@ -48,6 +46,57 @@ html {
     width: 88%;
     margin-left: auto;
     margin-right: auto;
+  }
+}
+
+/* ==================================================================
+   HEADER AND NAVIGATION
+================================================================== */
+
+header.site-header {
+  width: 760px;
+  max-width: 90%;
+  margin: 0 auto;
+  padding: 24px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.site-name {
+  color: #222222;
+  font-size: 19px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.site-nav {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.site-nav a {
+  color: #444444;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.site-nav a:hover {
+  color: #285b91;
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  header.site-header {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .site-nav {
+    gap: 16px;
+    flex-wrap: wrap;
   }
 }
 
@@ -308,4 +357,3 @@ body {
   float: right;
   padding-right: 5px;
 }
-
