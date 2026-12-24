@@ -1,23 +1,19 @@
-# Bem vindo à minha página pessoal
+# Welcome to my personal page
 
-@def title = "Ricardo M. S. Rosa"
-@def pt_lang = true
+@def title = "Akash Hattimani"
+@def pt_lang = false
 
 @@row
 @@container
-@@left ![Ricardo Rosa](/assets/img/rrosamontealban_square_small.jpg) @@
+@@left ![Akash Hattimani](/assets/img/self-image.jpeg) @@
 @@
-Sou Professor Titular do Departamento de Matemática Aplicada do [IM-UFRJ](www.im.ufrj.br), com doutorado em [Matemática Aplicada pela Universidade de Indiana](https://math.indiana.edu), nos EUA.
+I am a Data Science and Politics student at [Krea University](https://krea.edu.in).
 
-A minha formação é em equações a derivadas parciais, com ênfase em dinâmica em dimensão infinita, equações de Navier-Stokes de escoamentos incompressíveis e soluções estatísticas em turbulência.
+My interests are in development economics, policy analytics and financial inclusion.
 
-&mdash; Ricardo M. S. Rosa
-{{ cpfiletosite README.md }}
-<!-- ~~~
-<div style="clear: both"></div>
-~~~ -->
+&mdash; Akash Hattimani
 @@
 
-## Notícias
+## News
 
-\textinput{/assets/complements/news.md}
+* Website launched in December 2026.
