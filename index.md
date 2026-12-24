@@ -11,7 +11,7 @@ I am a Data Science and Politics student at [Krea University](https://krea.edu.i
 
 My interests are in development economics, policy analytics and financial inclusion.
 
-&mdash; Akash Hattimani
+&dash; Akash Hattimani
 @@
 
 ## News
